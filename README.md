@@ -1,7 +1,7 @@
 # LLM Interface
 A boilerplate to interact with LLM API.
 
-This is a personal repo. I recently often work with Fireworks API and `openai` library in several projects.
+This is a personal repo. It uses the `openai` library across several projects, with Fireworks and Hugging Face / OpenRouter options now.
 
 Run the example with `uv`.
 
